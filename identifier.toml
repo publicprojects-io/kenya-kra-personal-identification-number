@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "kenya-kra-personal-identification-number"
+crate = "kenya-kra-personal-identification-number"
+owner_team = "publicprojects-io/kenya-kra-personal-identification-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Kenya"
+name_en = "Kenya"
+iso = "KE"
+
+[identifier]
+name = "KRA Personal Identification Number (PIN)"
+name_en = "KRA Personal Identification Number (PIN)"
+reference_title = "Kenya Revenue Authority"
+reference_url = "https://en.wikipedia.org/wiki/Kenya_Revenue_Authority"
+description = "Eleven characters issued by the Kenya Revenue Authority: A for an individual (P for a company or other entity), nine digits and a final letter whose algorithm is not published. Not the same as the national ID number or Maisha Namba."
+where_found = "Printed on the KRA PIN certificate from the iTax portal, and on eTIMS invoices, payslips and tax returns."
+format = "Eleven characters issued by the Kenya Revenue Authority: A for an individual (P for a company or other entity), nine digits and a final letter whose algorithm is not published. Not the same as the national ID number or Maisha Namba."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (research-candidate-identifiers.md)"

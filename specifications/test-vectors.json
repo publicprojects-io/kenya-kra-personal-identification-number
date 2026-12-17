@@ -1,0 +1,57 @@
+{
+  "identifier": "kenya-kra-personal-identification-number",
+  "crate": "kenya-kra-personal-identification-number",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "A123456789Z",
+      "expected": "Ok",
+      "compact": "A123456789Z"
+    },
+    {
+      "id": "TV-2",
+      "input": "A12345678Z",
+      "expected": "Length",
+      "compact": "A12345678Z"
+    },
+    {
+      "id": "TV-3",
+      "input": "B123456789Z",
+      "expected": "Structure",
+      "compact": "B123456789Z"
+    },
+    {
+      "id": "TV-4",
+      "input": "A1234567890",
+      "expected": "Structure",
+      "compact": "A1234567890"
+    },
+    {
+      "id": "TV-5",
+      "input": "P051234567Q",
+      "expected": "Ok",
+      "compact": "P051234567Q"
+    },
+    {
+      "id": "TV-6",
+      "input": "§123456789Z",
+      "expected": "Characters",
+      "compact": "§123456789Z"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "A123456789Z",
+      "compact": "A123456789Z"
+    }
+  ]
+}
