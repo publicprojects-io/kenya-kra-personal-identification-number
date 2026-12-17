@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/kenya-kra-personal-identification-number-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the KRA Personal Identification Number (PIN) of Kenya: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

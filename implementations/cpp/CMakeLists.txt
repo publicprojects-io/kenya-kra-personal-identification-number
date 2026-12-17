@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(kenya_kra_personal_identification_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the KRA Personal Identification Number (PIN) of Kenya"
   HOMEPAGE_URL "https://github.com/publicprojects-io/kenya-kra-personal-identification-number/tree/main/implementations/cpp"
   LANGUAGES CXX)

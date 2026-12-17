@@ -1,6 +1,6 @@
 .{
     .name = .kenya_kra_personal_identificatio,
-    .version = "0.1.0",
+    .version = "0.1.1",
     .fingerprint = 0xc7af429c693ba009, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},

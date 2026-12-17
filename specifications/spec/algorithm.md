@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: KRA Personal Identification Number (PIN) (Kenya)"
 identifier: kenya-kra-personal-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -124,5 +124,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `kenya-kra-personal-identification-number` of `generator/defs/kenya-kra-personal-identification-number/defs/rust.rs` in the Rust
+The reference implementation is section `kenya-kra-personal-identification-number` of `kenya-kra-personal-identification-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`kenya-kra-personal-identification-number`](https://github.com/publicprojects-io/kenya-kra-personal-identification-number/tree/main/implementations/rust).

@@ -1,7 +1,7 @@
 ---
 title: "Specification: KRA Personal Identification Number (PIN) (Kenya)"
 identifier: kenya-kra-personal-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | KRA Personal Identification Number (PIN) |
 | Country | Kenya, ISO 3166 code `KE` |
 | Slug | `kenya-kra-personal-identification-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`kenya-kra-personal-identification-number`](https://github.com/publicprojects-io/kenya-kra-personal-identification-number/tree/main/implementations/rust) (Rust) |
 
