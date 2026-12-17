@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.KenyaKraPersonalIdentificationNumber", "src\PublicProjects.KenyaKraPersonalIdentificationNumber\PublicProjects.KenyaKraPersonalIdentificationNumber.csproj", "{90E65065-1DCA-5C81-8BCE-742CAD25A162}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.KenyaKraPersonalIdentificationNumber.Tests", "tests\PublicProjects.KenyaKraPersonalIdentificationNumber.Tests\PublicProjects.KenyaKraPersonalIdentificationNumber.Tests.csproj", "{398DCFB3-B31F-51D8-B895-E6A916224F78}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90E65065-1DCA-5C81-8BCE-742CAD25A162}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90E65065-1DCA-5C81-8BCE-742CAD25A162}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90E65065-1DCA-5C81-8BCE-742CAD25A162}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90E65065-1DCA-5C81-8BCE-742CAD25A162}.Release|Any CPU.Build.0 = Release|Any CPU
+		{398DCFB3-B31F-51D8-B895-E6A916224F78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{398DCFB3-B31F-51D8-B895-E6A916224F78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{398DCFB3-B31F-51D8-B895-E6A916224F78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{398DCFB3-B31F-51D8-B895-E6A916224F78}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87C389DF-8A48-58BF-98AD-B831D2F16ECC}
+	EndGlobalSection
+EndGlobal
